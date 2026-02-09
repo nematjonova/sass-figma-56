@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Payment Car Rent</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="main.css" />
+		<script src="./app.js" defer></script>
+		<script src="https://unpkg.com/imask"></script>
+	</head>
+	<body>
+		<nav>
+			<div class="logo">
+				<img src="./images/Logo.svg" alt="" />
+			</div>
+			<div class="icons">
+				<select id="languageSwitcher">
+					<option value="uz">Uz</option>
+					<option value="ru">Ru</option>
+					<option value="en">En</option>
+				</select>
+				<img src="./images/Like.svg" alt="" />
+				<img src="./images/Notification.svg" alt="" />
+				<img src="./images/Settings.svg" alt="" />
+				<img src="./images/Profil.svg" alt="" />
+			</div>
+		</nav>
+		<section>
+			<div class="cards">
+				<div class="card1">
+					<h3>Billing Info</h3>
+					<div class="p">
+						<p>Please enter your billing info</p>
+						<span>Step 1 of 4</span>
+					</div>
+					<div class="inputs1">
+						<div class="input1">
+							<h4>Name</h4>
+							<input id="username" type="text" placeholder="Your name" autocomplete="off" />
+						</div>
+						<div class="input2">
+							<h4>Phone Number</h4>
+							<input id="phone" type="text" placeholder="Phone number" autocomplete="off" />
+						</div>
+					</div>
+					<div class="inputs2">
+						<div class="input3">
+							<h4>Address</h4>
+							<input id="address" type="text" placeholder="Address" autocomplete="off" />
+						</div>
+						<div class="input4">
+							<h4>Town / City</h4>
+							<input id="town" type="text" placeholder="Town or city" autocomplete="off" />
+						</div>
+					</div>
+				</div>
+				<div class="card3">
+					<h3>Rental Info</h3>
+					<div class="p">
+						<p>Please select your rental date</p>
+						<span>Step 2 of 4</span>
+					</div>
+					<div class="pickup">
+						<img src="./images/Mark.svg" alt="" />
+						<h3>Pick - Up</h3>
+					</div>
+					<div class="inputs3">
+						<div class="input5">
+							<h4>Locations</h4>
+							<input id="city" type="text" placeholder="Select your city" autocomplete="off" />
+						</div>
+						<div class="input6">
+							<h4>Date</h4>
+							<input id="date" type="text" placeholder="Select your date" autocomplete="off" />
+						</div>
+					</div>
+					<div class="inputs4">
+						<div class="input7">
+							<h4>Time</h4>
+							<input id="time" type="text" placeholder="Select your time" autocomplete="off" />
+						</div>
+					</div>
+					<div class="pickup">
+						<img src="./images/Mark (1).svg" alt="" />
+						<h3>Drop - Off</h3>
+					</div>
+					<div class="inputs3">
+						<div class="input5">
+							<h4>Locations</h4>
+							<input id="city" type="text" placeholder="Select your city" autocomplete="off" />
+						</div>
+						<div class="input6">
+							<h4>Date</h4>
+							<input id="date" type="text" placeholder="Select your date" autocomplete="off" />
+						</div>
+					</div>
+					<div class="inputs4">
+						<div class="input7">
+							<h4>Time</h4>
+							<input id="time" type="text" placeholder="Select your time" autocomplete="off" />
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="card2">
+				<h3>Rental Summary</h3>
+				<p>
+					Prices may change depending on the length of the rental and the <br />
+					price of your rental car.
+				</p>
+				<div class="car">
+					<img src="./images/car.svg" alt="" />
+					<div class="cartext">
+						<h2>Nissan GT - R</h2>
+						<div class="review">
+							<img src="./images/star.svg" alt="" />
+							<span>440+ Reviewer</span>
+						</div>
+					</div>
+				</div>
+				<hr />
+				<div class="subtotal">
+					<span>Subtotal</span>
+					<h4>$80.00</h4>
+				</div>
+				<div class="tax">
+					<span>Tax</span>
+					<h4>$0</h4>
+				</div>
+				<input id="promo" type="text" placeholder="Apply promo code " />
+				<div class="h4">
+					<h4>Apply now</h4>
+				</div>
+
+				<div class="total">
+					<div class="text">
+						<h4>Total Rental Price</h4>
+						<p>Overall price and includes rental discount</p>
+					</div>
+					<h2>$80.00</h2>
+				</div>
+			</div>
+		</section>
+		<footer>
+			<div class="firsttext">
+				<div class="footlogo">
+					<div class="logos">
+						<div class="mm"><img src="./images/Logo.svg" alt="" /></div>
+						<p>
+							Our vision is to provide convenience <br />
+							and help increase your sales business.
+						</p>
+					</div>
+				</div>
+				<div class="foottext">
+					<div class="about">
+						<h3>About</h3>
+						<p>
+							How it works <br />
+							<br />
+							Featured
+							<br />
+							<br />
+							Partnership
+							<br />
+							<br />
+							Bussiness Relation
+						</p>
+					</div>
+					<div class="about">
+						<h3>Community</h3>
+						<p>
+							Events <br />
+							<br />
+							Blog
+							<br />
+							<br />
+							Podcast
+							<br />
+							<br />
+							Invite a friend
+						</p>
+					</div>
+					<div class="about">
+						<h3>Socials</h3>
+						<p>
+							Discord <br />
+							<br />
+							Instagram
+							<br />
+							<br />
+							Twitter
+							<br />
+							<br />
+							Facebook
+						</p>
+					</div>
+				</div>
+			</div>
+			<hr />
+			<div class="last">
+				<div class="ll"><p>©2022 MORENT. All rights reserved</p></div>
+				<div class="h4">
+					<h4>Privacy & Policy</h4>
+					<h4>Terms & Condition</h4>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
